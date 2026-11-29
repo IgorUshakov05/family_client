@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "MyVPN.app"
-               BlueprintName = "MyVPN"
-               ReferencedContainer = "container:MyVPN.xcodeproj">
+               BuildableName = "Family.app"
+               BlueprintName = "Family"
+               ReferencedContainer = "container:Family.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "MyVPNTests.xctest"
-               BlueprintName = "MyVPNTests"
-               ReferencedContainer = "container:MyVPN.xcodeproj">
+               BuildableName = "FamilyTests.xctest"
+               BlueprintName = "FamilyTests"
+               ReferencedContainer = "container:Family.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "MyVPN.app"
-            BlueprintName = "MyVPN"
-            ReferencedContainer = "container:MyVPN.xcodeproj">
+            BuildableName = "Family.app"
+            BlueprintName = "Family"
+            ReferencedContainer = "container:Family.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "MyVPN.app"
-            BlueprintName = "MyVPN"
-            ReferencedContainer = "container:MyVPN.xcodeproj">
+            BuildableName = "Family.app"
+            BlueprintName = "Family"
+            ReferencedContainer = "container:Family.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

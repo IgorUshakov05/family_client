@@ -1,4 +1,4 @@
-package com.myvpn
+package com.Family
 
 import android.app.Application
 import com.facebook.react.PackageList

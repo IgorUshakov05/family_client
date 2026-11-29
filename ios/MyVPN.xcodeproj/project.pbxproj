@@ -7,25 +7,133 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0C80B921A6F3F58F76C31292 /* libPods-MyVPN.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-MyVPN.a */; };
+		0C80B921A6F3F58F76C31292 /* libPods-Family.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-Family.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		3CB42CBC7A064BD687111459 /* Inter_18pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1A2299F3AFDA4CFDA94ACD90 /* Inter_18pt-Black.ttf */; };
+		3EB5EF890F4543EF9ACE0A74 /* Inter_18pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C05C809BFA4449358A30AFCD /* Inter_18pt-BlackItalic.ttf */; };
+		EDF80E894AB24F8296857D20 /* Inter_18pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1CB5A41865484C8EA701C009 /* Inter_18pt-Bold.ttf */; };
+		57CBCB6E607249569BA129A2 /* Inter_18pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C4C1521703ED409595585289 /* Inter_18pt-BoldItalic.ttf */; };
+		0B34858A4A9D4D57B6AE1515 /* Inter_18pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F207C3249C744A3BA6BA4FB8 /* Inter_18pt-ExtraBold.ttf */; };
+		D18A636F58B8400DB38C57BA /* Inter_18pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 14E128DA4F194347A1A5EC50 /* Inter_18pt-ExtraBoldItalic.ttf */; };
+		B96DE216A41840AE8ABDAC92 /* Inter_18pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FE98A4F754604403A27B4987 /* Inter_18pt-ExtraLight.ttf */; };
+		EE21E29B016F45A8BF8ACCCB /* Inter_18pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7EC682B06F1B4A46A8AEC441 /* Inter_18pt-ExtraLightItalic.ttf */; };
+		3C26D0399DB04F51B9916E30 /* Inter_18pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EAAC3E682D97409D80E00281 /* Inter_18pt-Italic.ttf */; };
+		00FB622BD2AA43EE94FC65F5 /* Inter_18pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 725FB1F63E414E8C9E175929 /* Inter_18pt-Light.ttf */; };
+		F7C1FA23F1354887B8849BB3 /* Inter_18pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8307D0D013E64F61B27DB493 /* Inter_18pt-LightItalic.ttf */; };
+		AD14699690D1442EBB283967 /* Inter_18pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 95B506B21A3B46B4BDAE545F /* Inter_18pt-Medium.ttf */; };
+		951FE776EFC3466A97B3D6CE /* Inter_18pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 519A18B85E7A4C3D89DA0977 /* Inter_18pt-MediumItalic.ttf */; };
+		9B7995CCDA2843AE81A77C65 /* Inter_18pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9AE3FD7F8E474AC3884BCFDE /* Inter_18pt-Regular.ttf */; };
+		5D2116E07E544D13A4DB0968 /* Inter_18pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8678F762515241F4A63D2792 /* Inter_18pt-SemiBold.ttf */; };
+		CE308D91D03647BB845B81A7 /* Inter_18pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8733B30B93EF4B0496FBF770 /* Inter_18pt-SemiBoldItalic.ttf */; };
+		302A884D48A74AC198BCF8CA /* Inter_18pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 20646C9D4F20445FACBADD62 /* Inter_18pt-Thin.ttf */; };
+		4AE14306B31242B591CB79E7 /* Inter_18pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 45F7F7969BAD40BB9337C703 /* Inter_18pt-ThinItalic.ttf */; };
+		9207D5D583E946E38EF722B8 /* Inter_24pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9F8CD1BCA7B94C92ADE16401 /* Inter_24pt-Black.ttf */; };
+		AE81B926F7D94A73B514A39C /* Inter_24pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7731E121F3F64B818E5CD3FC /* Inter_24pt-BlackItalic.ttf */; };
+		BEFD70D52A184017B2ACACCB /* Inter_24pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CE26ADD3A8FB417AA47A0285 /* Inter_24pt-Bold.ttf */; };
+		A759236797F54DD080538AD9 /* Inter_24pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B21BA3BA0FBA49068CF6833D /* Inter_24pt-BoldItalic.ttf */; };
+		9A743694586343FC9CA5BC8F /* Inter_24pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5736F545C49241BA93DD478E /* Inter_24pt-ExtraBold.ttf */; };
+		52CEFE9FBB574DDEA5360B45 /* Inter_24pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3C5F896DCA6F45B99EBF411D /* Inter_24pt-ExtraBoldItalic.ttf */; };
+		140E27EE5D2B456C8F513A3E /* Inter_24pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6F3EAB0F50484B5F89043C19 /* Inter_24pt-ExtraLight.ttf */; };
+		265A52E3EDF2496592A790FA /* Inter_24pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 04DD6F79A16E4CC8B2B5C6E7 /* Inter_24pt-ExtraLightItalic.ttf */; };
+		E9AEAE1217CE47B0845BB46E /* Inter_24pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1760B365F9F4955A9949F6B /* Inter_24pt-Italic.ttf */; };
+		E8CA541B49FF4064B0369E57 /* Inter_24pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C3141559CB8448738BFB0330 /* Inter_24pt-Light.ttf */; };
+		7410BA6F927040AD98103F64 /* Inter_24pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 17E3F410404A4AEE87421FEB /* Inter_24pt-LightItalic.ttf */; };
+		4C0069B13DC240AD879AB472 /* Inter_24pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FDF4D96B87A64A4585428EFC /* Inter_24pt-Medium.ttf */; };
+		131E8D03EF4C42A4A57E8464 /* Inter_24pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BA27B931D4E4E23BE6E2060 /* Inter_24pt-MediumItalic.ttf */; };
+		3DD5836442174CF5ABCD0466 /* Inter_24pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 923209EE36134121AEFD8909 /* Inter_24pt-Regular.ttf */; };
+		A2F8E7C34FBE4CA4A76C2259 /* Inter_24pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C466964429C04D8DBC6554C0 /* Inter_24pt-SemiBold.ttf */; };
+		73B069257B444D4AB0713D8D /* Inter_24pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A34301C322E450096BD2CC1 /* Inter_24pt-SemiBoldItalic.ttf */; };
+		28278146F6D44CFDA9D4B631 /* Inter_24pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 218A3DDC26F44DEDBC762ECD /* Inter_24pt-Thin.ttf */; };
+		E6E1E68207B54427A10C614F /* Inter_24pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8142C433B3DD46A7839A8BD5 /* Inter_24pt-ThinItalic.ttf */; };
+		04F261CC957C443BA830230B /* Inter_28pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5403C080FC644E8F8E80281A /* Inter_28pt-Black.ttf */; };
+		9E29FC35857E4F60BE266440 /* Inter_28pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5B43258EBF8D43548F702FB2 /* Inter_28pt-BlackItalic.ttf */; };
+		E1FB85D5212C4FB8847361DA /* Inter_28pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4C339873AAE74F9499AE85C8 /* Inter_28pt-Bold.ttf */; };
+		841B563A97EB48468E441A79 /* Inter_28pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 151AE2177E0141D89B592124 /* Inter_28pt-BoldItalic.ttf */; };
+		17770600DC4F46F3BB586C2D /* Inter_28pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1D21663B9BB4F6697A0A1F3 /* Inter_28pt-ExtraBold.ttf */; };
+		64071A5B914B4144BE16873D /* Inter_28pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 87FDC2E268274611982CCB8F /* Inter_28pt-ExtraBoldItalic.ttf */; };
+		6196E6D8D6B84515B5F3C317 /* Inter_28pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E809A240F0F047D6BF91A4A3 /* Inter_28pt-ExtraLight.ttf */; };
+		A840BD515BE44F9C835862C0 /* Inter_28pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 223539D0D3AE45D79FF49A29 /* Inter_28pt-ExtraLightItalic.ttf */; };
+		DD63FCC9767D47C299936932 /* Inter_28pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3D90BB2231354B4F9BB6AD73 /* Inter_28pt-Italic.ttf */; };
+		6A1EDF64BF53493E8F0C20E7 /* Inter_28pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B5AAC8EE2113494A820CB3BF /* Inter_28pt-Light.ttf */; };
+		975FC704EB3D48F89020BBDA /* Inter_28pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D81B8BCDC78B46168903C90A /* Inter_28pt-LightItalic.ttf */; };
+		C629A0D727D540059416F178 /* Inter_28pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 67AF93F995F54739A48B6246 /* Inter_28pt-Medium.ttf */; };
+		74C9545F68294259A851387D /* Inter_28pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A295841EA22D498690A18012 /* Inter_28pt-MediumItalic.ttf */; };
+		53837FC1958C495E8293A4A7 /* Inter_28pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0C862593D2414027A9FC2EE3 /* Inter_28pt-Regular.ttf */; };
+		5BB56395C2774301BA2252C1 /* Inter_28pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 78949A6C81944EC28AF0EDB7 /* Inter_28pt-SemiBold.ttf */; };
+		383AFBE5989647E6B61168AE /* Inter_28pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3A115BAAECA946C198D1875A /* Inter_28pt-SemiBoldItalic.ttf */; };
+		21ADB6E51C264F6AB99460BB /* Inter_28pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8D0E4F06B5E54802BD8CDD52 /* Inter_28pt-Thin.ttf */; };
+		CD396540CD964679AE9925F4 /* Inter_28pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 65371BD99EE6422C9D3EC2E0 /* Inter_28pt-ThinItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		13B07F961A680F5B00A75B9A /* MyVPN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyVPN.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = MyVPN/Images.xcassets; sourceTree = "<group>"; };
-		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = MyVPN/Info.plist; sourceTree = "<group>"; };
-		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = MyVPN/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B /* Pods-MyVPN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyVPN.debug.xcconfig"; path = "Target Support Files/Pods-MyVPN/Pods-MyVPN.debug.xcconfig"; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79 /* Pods-MyVPN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyVPN.release.xcconfig"; path = "Target Support Files/Pods-MyVPN/Pods-MyVPN.release.xcconfig"; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78 /* libPods-MyVPN.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MyVPN.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = MyVPN/AppDelegate.swift; sourceTree = "<group>"; };
-		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = MyVPN/SceneDelegate.swift; sourceTree = "<group>"; };
-		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MyVPN/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* Family.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Family.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Family/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Family/Info.plist; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Family/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3B4392A12AC88292D35C810B /* Pods-Family.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Family.debug.xcconfig"; path = "Target Support Files/Pods-Family/Pods-Family.debug.xcconfig"; sourceTree = "<group>"; };
+		5709B34CF0A7D63546082F79 /* Pods-Family.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Family.release.xcconfig"; path = "Target Support Files/Pods-Family/Pods-Family.release.xcconfig"; sourceTree = "<group>"; };
+		5DCACB8F33CDC322A6C60F78 /* libPods-Family.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Family.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Family/AppDelegate.swift; sourceTree = "<group>"; };
+		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = Family/SceneDelegate.swift; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Family/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		1A2299F3AFDA4CFDA94ACD90 /* Inter_18pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Black.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C05C809BFA4449358A30AFCD /* Inter_18pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-BlackItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1CB5A41865484C8EA701C009 /* Inter_18pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Bold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C4C1521703ED409595585289 /* Inter_18pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-BoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F207C3249C744A3BA6BA4FB8 /* Inter_18pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		14E128DA4F194347A1A5EC50 /* Inter_18pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FE98A4F754604403A27B4987 /* Inter_18pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraLight.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7EC682B06F1B4A46A8AEC441 /* Inter_18pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraLightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EAAC3E682D97409D80E00281 /* Inter_18pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Italic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		725FB1F63E414E8C9E175929 /* Inter_18pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Light.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8307D0D013E64F61B27DB493 /* Inter_18pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-LightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		95B506B21A3B46B4BDAE545F /* Inter_18pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Medium.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		519A18B85E7A4C3D89DA0977 /* Inter_18pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-MediumItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9AE3FD7F8E474AC3884BCFDE /* Inter_18pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Regular.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8678F762515241F4A63D2792 /* Inter_18pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-SemiBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8733B30B93EF4B0496FBF770 /* Inter_18pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-SemiBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		20646C9D4F20445FACBADD62 /* Inter_18pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Thin.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		45F7F7969BAD40BB9337C703 /* Inter_18pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ThinItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_18pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9F8CD1BCA7B94C92ADE16401 /* Inter_24pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Black.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7731E121F3F64B818E5CD3FC /* Inter_24pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-BlackItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CE26ADD3A8FB417AA47A0285 /* Inter_24pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Bold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B21BA3BA0FBA49068CF6833D /* Inter_24pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-BoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5736F545C49241BA93DD478E /* Inter_24pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3C5F896DCA6F45B99EBF411D /* Inter_24pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6F3EAB0F50484B5F89043C19 /* Inter_24pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraLight.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		04DD6F79A16E4CC8B2B5C6E7 /* Inter_24pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraLightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D1760B365F9F4955A9949F6B /* Inter_24pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Italic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C3141559CB8448738BFB0330 /* Inter_24pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Light.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		17E3F410404A4AEE87421FEB /* Inter_24pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-LightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FDF4D96B87A64A4585428EFC /* Inter_24pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Medium.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9BA27B931D4E4E23BE6E2060 /* Inter_24pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-MediumItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		923209EE36134121AEFD8909 /* Inter_24pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Regular.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C466964429C04D8DBC6554C0 /* Inter_24pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-SemiBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A34301C322E450096BD2CC1 /* Inter_24pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-SemiBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		218A3DDC26F44DEDBC762ECD /* Inter_24pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Thin.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8142C433B3DD46A7839A8BD5 /* Inter_24pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ThinItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_24pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5403C080FC644E8F8E80281A /* Inter_28pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Black.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5B43258EBF8D43548F702FB2 /* Inter_28pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-BlackItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4C339873AAE74F9499AE85C8 /* Inter_28pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Bold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		151AE2177E0141D89B592124 /* Inter_28pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-BoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D1D21663B9BB4F6697A0A1F3 /* Inter_28pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		87FDC2E268274611982CCB8F /* Inter_28pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E809A240F0F047D6BF91A4A3 /* Inter_28pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraLight.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		223539D0D3AE45D79FF49A29 /* Inter_28pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraLightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3D90BB2231354B4F9BB6AD73 /* Inter_28pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Italic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B5AAC8EE2113494A820CB3BF /* Inter_28pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Light.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D81B8BCDC78B46168903C90A /* Inter_28pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-LightItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		67AF93F995F54739A48B6246 /* Inter_28pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Medium.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A295841EA22D498690A18012 /* Inter_28pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-MediumItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0C862593D2414027A9FC2EE3 /* Inter_28pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Regular.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		78949A6C81944EC28AF0EDB7 /* Inter_28pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-SemiBold.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3A115BAAECA946C198D1875A /* Inter_28pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-SemiBoldItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8D0E4F06B5E54802BD8CDD52 /* Inter_28pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Thin.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		65371BD99EE6422C9D3EC2E0 /* Inter_28pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ThinItalic.ttf"; path = "../android/app/src/main/assets/fonts/Inter/static/Inter_28pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,14 +141,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 /* libPods-MyVPN.a in Frameworks */,
+				0C80B921A6F3F58F76C31292 /* libPods-Family.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		13B07FAE1A68108700A75B9A /* MyVPN */ = {
+		13B07FAE1A68108700A75B9A /* Family */ = {
 			isa = PBXGroup;
 			children = (
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
@@ -50,14 +158,14 @@
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
 			);
-			name = MyVPN;
+			name = Family;
 			sourceTree = "<group>";
 		};
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				5DCACB8F33CDC322A6C60F78 /* libPods-MyVPN.a */,
+				5DCACB8F33CDC322A6C60F78 /* libPods-Family.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -72,11 +180,12 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
-				13B07FAE1A68108700A75B9A /* MyVPN */,
+				13B07FAE1A68108700A75B9A /* Family */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				66FB5A51F36F4992B9D80C21 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -86,7 +195,7 @@
 		83CBBA001A601CBA00E9B192 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				13B07F961A680F5B00A75B9A /* MyVPN.app */,
+				13B07F961A680F5B00A75B9A /* Family.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -94,18 +203,80 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B /* Pods-MyVPN.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-MyVPN.release.xcconfig */,
+				3B4392A12AC88292D35C810B /* Pods-Family.debug.xcconfig */,
+				5709B34CF0A7D63546082F79 /* Pods-Family.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
 		};
+		66FB5A51F36F4992B9D80C21 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				1A2299F3AFDA4CFDA94ACD90 /* Inter_18pt-Black.ttf */,
+				C05C809BFA4449358A30AFCD /* Inter_18pt-BlackItalic.ttf */,
+				1CB5A41865484C8EA701C009 /* Inter_18pt-Bold.ttf */,
+				C4C1521703ED409595585289 /* Inter_18pt-BoldItalic.ttf */,
+				F207C3249C744A3BA6BA4FB8 /* Inter_18pt-ExtraBold.ttf */,
+				14E128DA4F194347A1A5EC50 /* Inter_18pt-ExtraBoldItalic.ttf */,
+				FE98A4F754604403A27B4987 /* Inter_18pt-ExtraLight.ttf */,
+				7EC682B06F1B4A46A8AEC441 /* Inter_18pt-ExtraLightItalic.ttf */,
+				EAAC3E682D97409D80E00281 /* Inter_18pt-Italic.ttf */,
+				725FB1F63E414E8C9E175929 /* Inter_18pt-Light.ttf */,
+				8307D0D013E64F61B27DB493 /* Inter_18pt-LightItalic.ttf */,
+				95B506B21A3B46B4BDAE545F /* Inter_18pt-Medium.ttf */,
+				519A18B85E7A4C3D89DA0977 /* Inter_18pt-MediumItalic.ttf */,
+				9AE3FD7F8E474AC3884BCFDE /* Inter_18pt-Regular.ttf */,
+				8678F762515241F4A63D2792 /* Inter_18pt-SemiBold.ttf */,
+				8733B30B93EF4B0496FBF770 /* Inter_18pt-SemiBoldItalic.ttf */,
+				20646C9D4F20445FACBADD62 /* Inter_18pt-Thin.ttf */,
+				45F7F7969BAD40BB9337C703 /* Inter_18pt-ThinItalic.ttf */,
+				9F8CD1BCA7B94C92ADE16401 /* Inter_24pt-Black.ttf */,
+				7731E121F3F64B818E5CD3FC /* Inter_24pt-BlackItalic.ttf */,
+				CE26ADD3A8FB417AA47A0285 /* Inter_24pt-Bold.ttf */,
+				B21BA3BA0FBA49068CF6833D /* Inter_24pt-BoldItalic.ttf */,
+				5736F545C49241BA93DD478E /* Inter_24pt-ExtraBold.ttf */,
+				3C5F896DCA6F45B99EBF411D /* Inter_24pt-ExtraBoldItalic.ttf */,
+				6F3EAB0F50484B5F89043C19 /* Inter_24pt-ExtraLight.ttf */,
+				04DD6F79A16E4CC8B2B5C6E7 /* Inter_24pt-ExtraLightItalic.ttf */,
+				D1760B365F9F4955A9949F6B /* Inter_24pt-Italic.ttf */,
+				C3141559CB8448738BFB0330 /* Inter_24pt-Light.ttf */,
+				17E3F410404A4AEE87421FEB /* Inter_24pt-LightItalic.ttf */,
+				FDF4D96B87A64A4585428EFC /* Inter_24pt-Medium.ttf */,
+				9BA27B931D4E4E23BE6E2060 /* Inter_24pt-MediumItalic.ttf */,
+				923209EE36134121AEFD8909 /* Inter_24pt-Regular.ttf */,
+				C466964429C04D8DBC6554C0 /* Inter_24pt-SemiBold.ttf */,
+				7A34301C322E450096BD2CC1 /* Inter_24pt-SemiBoldItalic.ttf */,
+				218A3DDC26F44DEDBC762ECD /* Inter_24pt-Thin.ttf */,
+				8142C433B3DD46A7839A8BD5 /* Inter_24pt-ThinItalic.ttf */,
+				5403C080FC644E8F8E80281A /* Inter_28pt-Black.ttf */,
+				5B43258EBF8D43548F702FB2 /* Inter_28pt-BlackItalic.ttf */,
+				4C339873AAE74F9499AE85C8 /* Inter_28pt-Bold.ttf */,
+				151AE2177E0141D89B592124 /* Inter_28pt-BoldItalic.ttf */,
+				D1D21663B9BB4F6697A0A1F3 /* Inter_28pt-ExtraBold.ttf */,
+				87FDC2E268274611982CCB8F /* Inter_28pt-ExtraBoldItalic.ttf */,
+				E809A240F0F047D6BF91A4A3 /* Inter_28pt-ExtraLight.ttf */,
+				223539D0D3AE45D79FF49A29 /* Inter_28pt-ExtraLightItalic.ttf */,
+				3D90BB2231354B4F9BB6AD73 /* Inter_28pt-Italic.ttf */,
+				B5AAC8EE2113494A820CB3BF /* Inter_28pt-Light.ttf */,
+				D81B8BCDC78B46168903C90A /* Inter_28pt-LightItalic.ttf */,
+				67AF93F995F54739A48B6246 /* Inter_28pt-Medium.ttf */,
+				A295841EA22D498690A18012 /* Inter_28pt-MediumItalic.ttf */,
+				0C862593D2414027A9FC2EE3 /* Inter_28pt-Regular.ttf */,
+				78949A6C81944EC28AF0EDB7 /* Inter_28pt-SemiBold.ttf */,
+				3A115BAAECA946C198D1875A /* Inter_28pt-SemiBoldItalic.ttf */,
+				8D0E4F06B5E54802BD8CDD52 /* Inter_28pt-Thin.ttf */,
+				65371BD99EE6422C9D3EC2E0 /* Inter_28pt-ThinItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		13B07F861A680F5B00A75B9A /* MyVPN */ = {
+		13B07F861A680F5B00A75B9A /* Family */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "MyVPN" */;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Family" */;
 			buildPhases = (
 				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
@@ -119,9 +290,9 @@
 			);
 			dependencies = (
 			);
-			name = MyVPN;
-			productName = MyVPN;
-			productReference = 13B07F961A680F5B00A75B9A /* MyVPN.app */;
+			name = Family;
+			productName = Family;
+			productReference = 13B07F961A680F5B00A75B9A /* Family.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -137,7 +308,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "MyVPN" */;
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Family" */;
 			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -150,7 +321,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				13B07F861A680F5B00A75B9A /* MyVPN */,
+				13B07F861A680F5B00A75B9A /* Family */,
 			);
 		};
 /* End PBXProject section */
@@ -162,6 +333,60 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				3CB42CBC7A064BD687111459 /* Inter_18pt-Black.ttf in Resources */,
+				3EB5EF890F4543EF9ACE0A74 /* Inter_18pt-BlackItalic.ttf in Resources */,
+				EDF80E894AB24F8296857D20 /* Inter_18pt-Bold.ttf in Resources */,
+				57CBCB6E607249569BA129A2 /* Inter_18pt-BoldItalic.ttf in Resources */,
+				0B34858A4A9D4D57B6AE1515 /* Inter_18pt-ExtraBold.ttf in Resources */,
+				D18A636F58B8400DB38C57BA /* Inter_18pt-ExtraBoldItalic.ttf in Resources */,
+				B96DE216A41840AE8ABDAC92 /* Inter_18pt-ExtraLight.ttf in Resources */,
+				EE21E29B016F45A8BF8ACCCB /* Inter_18pt-ExtraLightItalic.ttf in Resources */,
+				3C26D0399DB04F51B9916E30 /* Inter_18pt-Italic.ttf in Resources */,
+				00FB622BD2AA43EE94FC65F5 /* Inter_18pt-Light.ttf in Resources */,
+				F7C1FA23F1354887B8849BB3 /* Inter_18pt-LightItalic.ttf in Resources */,
+				AD14699690D1442EBB283967 /* Inter_18pt-Medium.ttf in Resources */,
+				951FE776EFC3466A97B3D6CE /* Inter_18pt-MediumItalic.ttf in Resources */,
+				9B7995CCDA2843AE81A77C65 /* Inter_18pt-Regular.ttf in Resources */,
+				5D2116E07E544D13A4DB0968 /* Inter_18pt-SemiBold.ttf in Resources */,
+				CE308D91D03647BB845B81A7 /* Inter_18pt-SemiBoldItalic.ttf in Resources */,
+				302A884D48A74AC198BCF8CA /* Inter_18pt-Thin.ttf in Resources */,
+				4AE14306B31242B591CB79E7 /* Inter_18pt-ThinItalic.ttf in Resources */,
+				9207D5D583E946E38EF722B8 /* Inter_24pt-Black.ttf in Resources */,
+				AE81B926F7D94A73B514A39C /* Inter_24pt-BlackItalic.ttf in Resources */,
+				BEFD70D52A184017B2ACACCB /* Inter_24pt-Bold.ttf in Resources */,
+				A759236797F54DD080538AD9 /* Inter_24pt-BoldItalic.ttf in Resources */,
+				9A743694586343FC9CA5BC8F /* Inter_24pt-ExtraBold.ttf in Resources */,
+				52CEFE9FBB574DDEA5360B45 /* Inter_24pt-ExtraBoldItalic.ttf in Resources */,
+				140E27EE5D2B456C8F513A3E /* Inter_24pt-ExtraLight.ttf in Resources */,
+				265A52E3EDF2496592A790FA /* Inter_24pt-ExtraLightItalic.ttf in Resources */,
+				E9AEAE1217CE47B0845BB46E /* Inter_24pt-Italic.ttf in Resources */,
+				E8CA541B49FF4064B0369E57 /* Inter_24pt-Light.ttf in Resources */,
+				7410BA6F927040AD98103F64 /* Inter_24pt-LightItalic.ttf in Resources */,
+				4C0069B13DC240AD879AB472 /* Inter_24pt-Medium.ttf in Resources */,
+				131E8D03EF4C42A4A57E8464 /* Inter_24pt-MediumItalic.ttf in Resources */,
+				3DD5836442174CF5ABCD0466 /* Inter_24pt-Regular.ttf in Resources */,
+				A2F8E7C34FBE4CA4A76C2259 /* Inter_24pt-SemiBold.ttf in Resources */,
+				73B069257B444D4AB0713D8D /* Inter_24pt-SemiBoldItalic.ttf in Resources */,
+				28278146F6D44CFDA9D4B631 /* Inter_24pt-Thin.ttf in Resources */,
+				E6E1E68207B54427A10C614F /* Inter_24pt-ThinItalic.ttf in Resources */,
+				04F261CC957C443BA830230B /* Inter_28pt-Black.ttf in Resources */,
+				9E29FC35857E4F60BE266440 /* Inter_28pt-BlackItalic.ttf in Resources */,
+				E1FB85D5212C4FB8847361DA /* Inter_28pt-Bold.ttf in Resources */,
+				841B563A97EB48468E441A79 /* Inter_28pt-BoldItalic.ttf in Resources */,
+				17770600DC4F46F3BB586C2D /* Inter_28pt-ExtraBold.ttf in Resources */,
+				64071A5B914B4144BE16873D /* Inter_28pt-ExtraBoldItalic.ttf in Resources */,
+				6196E6D8D6B84515B5F3C317 /* Inter_28pt-ExtraLight.ttf in Resources */,
+				A840BD515BE44F9C835862C0 /* Inter_28pt-ExtraLightItalic.ttf in Resources */,
+				DD63FCC9767D47C299936932 /* Inter_28pt-Italic.ttf in Resources */,
+				6A1EDF64BF53493E8F0C20E7 /* Inter_28pt-Light.ttf in Resources */,
+				975FC704EB3D48F89020BBDA /* Inter_28pt-LightItalic.ttf in Resources */,
+				C629A0D727D540059416F178 /* Inter_28pt-Medium.ttf in Resources */,
+				74C9545F68294259A851387D /* Inter_28pt-MediumItalic.ttf in Resources */,
+				53837FC1958C495E8293A4A7 /* Inter_28pt-Regular.ttf in Resources */,
+				5BB56395C2774301BA2252C1 /* Inter_28pt-SemiBold.ttf in Resources */,
+				383AFBE5989647E6B61168AE /* Inter_28pt-SemiBoldItalic.ttf in Resources */,
+				21ADB6E51C264F6AB99460BB /* Inter_28pt-Thin.ttf in Resources */,
+				CD396540CD964679AE9925F4 /* Inter_28pt-ThinItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -190,15 +415,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
@@ -216,7 +441,7 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-MyVPN-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-Family-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -229,15 +454,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-resources-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-resources-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MyVPN/Pods-MyVPN-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Family/Pods-Family-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -257,13 +482,13 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-MyVPN.debug.xcconfig */;
+			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-Family.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_BITCODE = NO;
-				INFOPLIST_FILE = MyVPN/Info.plist;
+				INFOPLIST_FILE = Family/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -276,7 +501,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				PRODUCT_NAME = MyVPN;
+				PRODUCT_NAME = Family;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -287,12 +512,12 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-MyVPN.release.xcconfig */;
+			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-Family.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				INFOPLIST_FILE = MyVPN/Info.plist;
+				INFOPLIST_FILE = Family/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -305,7 +530,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				PRODUCT_NAME = MyVPN;
+				PRODUCT_NAME = Family;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -455,7 +680,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "MyVPN" */ = {
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Family" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				13B07F941A680F5B00A75B9A /* Debug */,
@@ -464,7 +689,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "MyVPN" */ = {
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Family" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				83CBBA201A601CBA00E9B192 /* Debug */,

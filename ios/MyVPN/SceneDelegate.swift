@@ -30,7 +30,7 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
     #endif
     
     reactNativeFactory?.startReactNative(
-      withModuleName: "MyVPN",
+      withModuleName: "Family",
       in: window,
       connectionOptions: connectionOptions
     )
